@@ -6,15 +6,17 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/Aza81/Isla-dinamica"><b>Isla dinámica</b></a> ·
+  <a href="https://azabachect.com"><b>azabachect.com</b></a> ·
+  <a href="https://github.com/Aza81/Isla-dinamica">Isla dinámica</a> ·
   <a href="https://github.com/Aza81/Isla-dinamica/releases/latest">Descargar</a> ·
   <a href="https://github.com/Aza81/Isla-dinamica/issues">Ideas y fallos</a> ·
-  <a href="https://github.com/Aza81?tab=repositories">Repositorios</a>
+  <a href="https://discord.gg/vtxjDhjAUp">Discord</a> ·
+  <a href="https://www.instagram.com/rrafa.rb07/">Instagram</a>
 </p>
 
 ## Ahora
 
-Estoy con **[Isla dinámica](https://github.com/Aza81/Isla-dinamica)**, una isla flotante para Windows al estilo de la del iPhone. Es gratis y se puede descargar.
+Estoy con **[Isla dinámica](https://github.com/Aza81/Isla-dinamica)**, una isla flotante para Windows al estilo de la del iPhone. Es gratis y se puede descargar. A la vez estudio el grado superior de **Desarrollo de Aplicaciones Web**, después del grado medio en Sistemas Microinformáticos y Redes.
 
 ## Proyecto destacado
 
@@ -28,6 +30,20 @@ Música, notificaciones, calendario con recordatorios, temporizador, bandeja de 
 - **Tres formas:** píldora, círculo y estilo iPhone.
 - **Modo juego:** se esconde y casi se para con algo a pantalla completa.
 - **Ligera:** la 1.2 usa unas cuatro veces menos procesador que la 1.1 con música sonando.
+
+## Más proyectos
+
+**[azabachect.com](https://azabachect.com)** · Mi web<br>
+Con una versión de la isla dinámica como menú y lo último que publico aquí.
+
+**[ND Development](https://newdreams-rp.vercel.app/)** · FiveM<br>
+Scripts y funciones a medida para comunidades de rol en GTA V.
+
+**[Nocaut](https://nocaut-project-web.vercel.app/)** · FiveM<br>
+Servidor de rol que dirigí, con identidad gráfica propia.
+
+**[NordCargo Galicia](https://nordcargo-galicia.vercel.app/)** · Logística<br>
+Empresa virtual de transporte con su propio sistema de gestión.
 
 ## Últimas versiones
 
