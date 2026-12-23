@@ -1,7 +1,7 @@
 <a href="https://github.com/Aza81/Isla-dinamica">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-oscuro.png">
-    <img src="assets/cabecera-claro.png" alt="Azabachect. Hago webs y aplicaciones de escritorio. Lo último: una isla dinámica para Windows." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscuro.png">
+    <img src="assets/portada-claro.png" alt="Azabachect. Hago webs y aplicaciones de escritorio. Lo último: una isla dinámica para Windows." width="100%">
   </picture>
 </a>
 
