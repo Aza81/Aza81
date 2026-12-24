@@ -39,8 +39,8 @@ Con una versión de la isla dinámica como menú y lo último que publico aquí.
 **[Cascales Da Silva](https://cascales.vercel.app/)** · Web<br>
 Web para un club de boxeo de Cartagena: la escuela, galería, reseñas y contacto.
 
-**[ND Development](https://newdreams-rp.vercel.app/)** · FiveM<br>
-Scripts y funciones a medida para comunidades de rol en GTA V.
+**[ND Development](https://nd-development.vercel.app/)** · FiveM<br>
+Tienda de scripts y mapeados para servidores de FiveM, con pago por Tebex.
 
 **[Nocaut](https://nocaut-project-web.vercel.app/)** · FiveM<br>
 Servidor de rol que dirigí, con identidad gráfica propia.
