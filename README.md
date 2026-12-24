@@ -21,7 +21,7 @@ Estoy con **[Isla dinámica](https://github.com/Aza81/Isla-dinamica)**, una isla
 ## Proyecto destacado
 
 **[Isla dinámica](https://github.com/Aza81/Isla-dinamica)** · Aplicación para Windows · <sub>2026 – hoy</sub><br>
-Música, notificaciones, calendario con recordatorios, temporizador, bandeja de archivos y uso del PC, siempre arriba de la pantalla. Electron y PowerShell.
+Música con letra, llamadas de Discord, notificaciones con foto, temporizador, bandeja de archivos y temas, siempre arriba de la pantalla. Se actualiza sola. Electron y PowerShell.
 
 | Panel | Temporizador | Uso del PC |
 | :---: | :---: | :---: |
@@ -48,6 +48,7 @@ Servidor de rol que dirigí, con identidad gráfica propia.
 ## Últimas versiones
 
 <!-- versiones:inicio -->
+- [Isla 1.3](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.3.0) · <sub>24 dic 2026</sub>
 - [Isla 1.2](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.2.0) · <sub>23 dic 2026</sub>
 - [Isla 1.1](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.1.0) · <sub>23 dic 2026</sub>
 <!-- versiones:fin -->
