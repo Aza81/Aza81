@@ -48,9 +48,11 @@ Servidor de rol que dirigí, con identidad gráfica propia.
 ## Últimas versiones
 
 <!-- versiones:inicio -->
-- [Isla 1.3](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.3.0) · <sub>24 dic 2026</sub>
-- [Isla 1.2](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.2.0) · <sub>23 dic 2026</sub>
-- [Isla 1.1](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.1.0) · <sub>23 dic 2026</sub>
+- [Isla 1.5.3](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.3) · <sub>24 dic 2026</sub>
+- [Isla 1.5.2](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.2) · <sub>24 dic 2026</sub>
+- [Isla 1.5.1](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.1) · <sub>24 dic 2026</sub>
+- [Isla 1.5](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.0) · <sub>24 dic 2026</sub>
+- [Isla 1.4](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.4.0) · <sub>24 dic 2026</sub>
 <!-- versiones:fin -->
 
 <sub>Esta lista se actualiza sola cada día.</sub>
