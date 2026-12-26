@@ -57,11 +57,11 @@ Servidor de rol que dirigí, con identidad gráfica propia.
 ## Últimas versiones
 
 <!-- versiones:inicio -->
+- [RPEmotes Redesign 1.0](https://github.com/Aza81/rpemotes-redesign/releases/tag/v1.0.0) · <sub>26 dic 2026</sub>
+- [OX Inventory Redesign 1.0.1](https://github.com/Aza81/ox-inventory-redesign/releases/tag/v2.48.3-nd.2) · <sub>26 dic 2026</sub>
+- [OX Inventory Redesign 1.0](https://github.com/Aza81/ox-inventory-redesign/releases/tag/v2.48.3-nd.1) · <sub>26 dic 2026</sub>
+- [Isla 1.6](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.6.0) · <sub>26 dic 2026</sub>
 - [Isla 1.5.3](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.3) · <sub>24 dic 2026</sub>
-- [Isla 1.5.2](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.2) · <sub>24 dic 2026</sub>
-- [Isla 1.5.1](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.1) · <sub>24 dic 2026</sub>
-- [Isla 1.5](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.5.0) · <sub>24 dic 2026</sub>
-- [Isla 1.4](https://github.com/Aza81/Isla-dinamica/releases/tag/v1.4.0) · <sub>24 dic 2026</sub>
 <!-- versiones:fin -->
 
 <sub>Esta lista se actualiza sola cada día.</sub>
