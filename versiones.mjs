@@ -1,4 +1,4 @@
-// Escribe en el README las últimas versiones publicadas de los repositorios públicos.
+// Escribe en el README la última versión de cada repositorio público.
 import { readFileSync, writeFileSync } from 'node:fs'
 
 const usuario = process.env.GITHUB_REPOSITORY_OWNER || 'Aza81'
@@ -12,8 +12,8 @@ async function pedir(ruta) {
 
 const repos = (await pedir(`/users/${usuario}/repos?per_page=100&type=owner`)).filter(r => !r.fork && !r.private)
 const versiones = (await Promise.all(repos.map(r => pedir(`/repos/${r.full_name}/releases?per_page=5`))))
-  .flat()
-  .filter(v => !v.draft && !v.prerelease)
+  .map(vs => vs.find(v => !v.draft && !v.prerelease))
+  .filter(Boolean)
   .sort((a, b) => b.published_at.localeCompare(a.published_at))
   .slice(0, 5)
 
