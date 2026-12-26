@@ -21,7 +21,7 @@ Estoy con **[Isla dinámica](https://github.com/Aza81/Isla-dinamica)**, una isla
 ## Proyecto destacado
 
 **[Isla dinámica](https://github.com/Aza81/Isla-dinamica)** · Aplicación para Windows · <sub>2026 – hoy</sub><br>
-Música con letra, llamadas de Discord, notificaciones con foto, temporizador, bandeja de archivos y temas, siempre arriba de la pantalla. Se actualiza sola. Electron y PowerShell.
+Música con letra, llamadas de Discord, notificaciones con foto, temporizador, bandeja de archivos y temas, siempre arriba de la pantalla. En español y en inglés, y se actualiza sola. Electron y PowerShell.
 
 | Panel | Temporizador | Uso del PC |
 | :---: | :---: | :---: |
@@ -30,6 +30,15 @@ Música con letra, llamadas de Discord, notificaciones con foto, temporizador, b
 - **Tres formas:** píldora, círculo y estilo iPhone.
 - **Modo juego:** se esconde y casi se para con algo a pantalla completa.
 - **Ligera:** la 1.2 usa unas cuatro veces menos procesador que la 1.1 con música sonando.
+
+## Código abierto para FiveM
+
+Dos rediseños gratis, con todo el código y licencia GPL-3.0.
+
+| [OX Inventory Redesign](https://github.com/Aza81/ox-inventory-redesign) | [RPEmotes Redesign](https://github.com/Aza81/rpemotes-redesign) |
+| :---: | :---: |
+| <a href="https://github.com/Aza81/ox-inventory-redesign"><img src="assets/ox-inventory.png" alt="Inventario con accesos rápidos, filtros y rarezas" width="380"></a> | <a href="https://github.com/Aza81/rpemotes-redesign"><img src="assets/rpemotes.png" alt="Menú de animaciones con iconos y teclas rápidas" width="380"></a> |
+| Inventario con tiendas con cesta, mesa de trabajo, ropa y rarezas. Sobre [ox_inventory](https://github.com/overextended/ox_inventory). | Menú de animaciones con buscador, listas y teclas rápidas. Sobre [rpemotes-reborn](https://github.com/alberttheprince/rpemotes-reborn). |
 
 ## Más proyectos
 
@@ -62,6 +71,7 @@ Servidor de rol que dirigí, con identidad gráfica propia.
 **Web** · HTML, CSS, JavaScript, TypeScript<br>
 **Escritorio** · Electron, Node.js<br>
 **Windows** · PowerShell, C#<br>
+**FiveM** · Lua, React<br>
 **Automatización** · GitHub Actions
 
 <br>
